@@ -23,7 +23,44 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 ---
 
 ## 💻 Program
+class Rectangle:
+    def __init__(self, length, breadth):
+        self.__length = length
+        self.__breadth = breadth
 
+    def display(self):
+        area = self.__length * self.__breadth
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
+        print("Area of Rectangle:", area)
+
+obj = Rectangle(10, 5)
+obj.display()
 ## Output
-
+Length: 10
+Breadth: 5
+Area of Rectangle: 50
 ## Result
+## **Ex: Python OOP – Encapsulation with Private Members**
+
+### **Aim**
+
+To implement Encapsulation in Python by defining a class `Rectangle` with private member variables `__length` and `__breadth`.
+
+### **Program**
+
+```
+class Rectangle:    def __init__(self, length, breadth):        self.__length = length        self.__breadth = breadth    def display(self):        area = self.__length * self.__breadth        print("Length:", self.__length)        print("Breadth:", self.__breadth)        print("Area of Rectangle:", area)obj = Rectangle(10, 5)obj.display()
+```
+
+### **Output**
+
+```
+Length: 10
+Breadth: 5
+Area of Rectangle: 50
+```
+
+### **Result**
+
+Thus, the Python program to demonstrate Encapsulation using private member variables was executed successfully, and the expected output was obtained.
